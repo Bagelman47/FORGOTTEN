@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "forgotten",
-	"version": "v1.0.1",
+	"version": "$version",
 	"name": "FORGOTTEN",
 	"description": "Aren't you forgetting something important?",
 	"authors": [
