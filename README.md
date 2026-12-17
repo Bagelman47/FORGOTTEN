@@ -2,7 +2,7 @@
 Aren't you forgetting something important?
 
 ## Why I made it
-because i though i was forgetting something
+because i thought i was forgetting something
 
 ## How I made it
 i just used preLaunch and windows msgboxes (btw this is windows only)
