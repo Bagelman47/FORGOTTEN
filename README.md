@@ -1,9 +1,14 @@
 # FORGOTTEN
+Aren't you forgetting something important?
 
-## Setup
+## Why I made it
+because i though i was forgetting something
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## How I made it
+i just used preLaunch and windows msgboxes (btw this is windows only)
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+## How to install
+1. install [fabric](https://fabricmc.net/)
+2. download [forgotten-v1.0.0.jar](https://github.com/Bagelman47/FORGOTTEN/releases/latest/)
+3. drag forgotten-v1.0.0.jar into ur mods folder
+4. open minecraft
